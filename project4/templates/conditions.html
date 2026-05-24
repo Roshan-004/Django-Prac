@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Conditions</h1>
+        <h1> <!--
+	{% if age > 11 %}
+		{{ name }} is minor
+	{% endif %}
+        -->
+
+    <!--
+	{% if age < 11 %}
+		{{ name }} is minor
+	{% else %}
+		{{ name }} is adult
+	{% endif %}
+        -->
+
+<!--
+	{% if age < 11 %}
+		{{ name }} is minor
+	{% elif age < 18 %}
+		{{ name }} is teen
+	{% else %}
+		{{ name }} is adult
+	{% endif %}
+        -->
+
+    <!--
+	{% if age < 18 %}
+	    {% if age < 12 %}
+		    {{ name }} is minor
+		{% else %}
+		    {{ name }} is teen
+		{% endif %}
+	{% else %}
+		{% if age < 60 %}
+		    right to vote
+		{% else %}
+		    senior citizen
+		{% endif %}
+	{% endif %}
+        -->
+    
+    <!--
+    {% for i in name %}
+		<h1>{{ i }}</h1>
+	{% endfor %}
+		-->
+
+		</h1>
+	</center>
+</body>
+</html>

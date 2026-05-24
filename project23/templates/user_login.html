@@ -1,0 +1,22 @@
+{% extends 'dummy.html' %}
+
+    {% block title %}
+    <title>Login</title>
+    {% endblock %}
+{% block body_block %}
+    <center>
+        <h1> Login form</h1>
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <label for="usernamee">username</label>
+            <input type="text" name="username" id="username"><br>
+
+            <label for="password">password</label>
+            <input type="password" name="password" id="password"><br>
+            <input type="submit" value="submit"><br>
+
+            <a href="{% url 'reset_password' %}"> forget password </a>
+        </form>
+    </center>
+{% endblock %}

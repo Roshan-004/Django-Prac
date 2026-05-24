@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <table border="2px">
+            <tr>
+                <th>did</th>
+                <th>eid</th>
+                <th>ename</th>
+                <th>ejob</th>
+                <th>esal</th>
+                <th>MGR</th>
+                <th>comm</th>
+                <th>hdate</th>
+            </tr>
+            {% for wo in qlwo %}
+                <tr>
+                    <td>{{wo.did}}</td>
+                    <td>{{wo.eid}}</td>
+                    <td>{{wo.ename}}</td>
+                    <td>{{wo.ejob}}</td>
+                    <td>{{wo.esal}}</td>
+                    <td>{{wo.MGR}}</td>
+                    <td>{{wo.comm}}</td>
+                    <td>{{wo.hdate}}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>

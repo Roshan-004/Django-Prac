@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title %}
+<title>parent </title>
+{% endblock %}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <center>
+    <h1 class="btn btn-primary">parent1 content</h1><br>
+    <h1 class="btn btn-primary">parent2 content</h1><br>
+{% block body_block %}
+<h1 class="btn btn-secondary">parent3 content</h1><br>
+{% endblock %}
+    <h1 class="btn btn-primary">parent4 content</h1><br>
+    <h1 class="btn btn-primary">parent5 content</h1><br>
+    </center>    
+</body>
+</html>

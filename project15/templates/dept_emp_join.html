@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Dept_emp_join</h1>
+        {% for deo in adeo %}
+            {% if deo.emp_set.all %}
+            <h1>{{deo.dname}} {{deo.did}}</h1>
+            <table border="3px">
+                <tr>
+                    <th>ename</th>
+                    <th>eid</th>
+                    <th>ejob</th>
+                    <th>esal</th>
+                    <th>hdate</th>
+                    <th>comm</th>
+                    <th>MGR</th>
+                    
+                </tr>
+                {% for eo in deo.emp_set.all %}
+                    <tr>
+                        <td>{{eo.ename}}</td>
+                        <td>{{eo.eid}}</td>
+                        <td>{{eo.ejob}}</td>
+                        <td>{{eo.esal}}</td>
+                        <td>{{eo.hdate}}</td>
+                        <td>{{eo.comm}}</td>
+                        <td>{{eo.MGR}}</td>
+                    </tr>
+                {% endfor %}
+            </table>
+            {% endif %}
+        {% endfor %}
+    </center>
+</body>
+</html>

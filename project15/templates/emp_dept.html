@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Emp_Dept</h1>
+        <table border="3px">
+            <tr>
+                <th>did</th>
+                <th>eid</th>
+                <th>ename</th>
+                <th>ejob</th>
+                <th>esal</th>
+                <th>MGR</th>
+                <th>comm</th>
+                <th>hdate</th>
+                <th>did</th>
+                <th>dname</th>
+                <th>loc</th>
+            </tr>
+            {% for edo in qledo %}
+            <tr>
+                <td>{{edo.did}}</td>
+                <td>{{edo.eid}}</td>
+                <td>{{edo.ename}}</td>
+                <td>{{edo.ejob}}</td>
+                <td>{{edo.esal}}</td>
+                <td>{{edo.MGR}}</td>
+                <td>{{edo.comm}}</td>
+                <td>{{edo.hdate}}</td>
+                <td>{{edo.did.did}}</td>
+                <td>{{edo.did.dname}}</td>
+                <td>{{edo.did.loc}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>
